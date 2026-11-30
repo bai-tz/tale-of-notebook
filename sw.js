@@ -1,4 +1,4 @@
-const CACHE = 'chanban-v2';
+const CACHE = 'mogu-v3';
 const CORE = ['./', './index.html', './icon-192.png', './icon-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
