@@ -1,4 +1,4 @@
-const CACHE = 'mogu-v15';
+const CACHE = 'mogu-v16';
 const CORE = ['./', './index.html', './icon-192.png', './icon-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
